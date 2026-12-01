@@ -140,7 +140,7 @@ export const education = [
     degree: "B.Tech in Information Technology",
     school: "RTM Nagpur University",
     year: "2023 — 2027",
-    grade: "6th Sem SGPA: 9.0",
+    grade: "7th Sem SGPA: 9.38",
     icon: "cap",
 
   },
