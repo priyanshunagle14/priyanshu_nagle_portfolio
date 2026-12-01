@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/react";
 import { ThemeProvider } from "./context/ThemeContext";
 import { ToastProvider } from "./context/ToastContext";
 import Cursor from "./components/Cursor";
@@ -29,6 +30,7 @@ export default function App() {
           </main>
           <Footer />
         </div>
+        <Analytics />
       </ToastProvider>
     </ThemeProvider>
   );
